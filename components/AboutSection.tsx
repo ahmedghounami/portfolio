@@ -61,7 +61,7 @@ export default function AboutSection() {
 
           {[
             { v: 12, s: "", label: "templates shipped in Portify" },
-            { v: 2, s: "", label: "engineering internships" },
+            { v: 2, s: "", label: "internship & freelance roles" },
             { v: 7, s: "", label: "RNCP level track at 42 Paris" },
             { v: 3, s: "+", label: "years writing code daily" },
           ].map((stat, i) => (

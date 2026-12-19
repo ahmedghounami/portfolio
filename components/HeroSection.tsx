@@ -68,7 +68,7 @@ export default function HeroSection({ ready }: { ready: boolean }) {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
-            Open to full-time roles & freelance
+            Open to internships & alternance
           </span>
           <span>
             {profile.location} · <span className="tabular-nums text-muted">{time ?? "--:--:--"}</span>

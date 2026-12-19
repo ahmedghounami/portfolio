@@ -42,7 +42,7 @@ export default function ContactSection({ onToast }: { onToast: (message: string)
         </h2>
 
         <Reveal delay={0.2} className="mt-12 max-w-xl text-lg leading-relaxed text-muted">
-          I&apos;m looking for full-time engineering roles and selected freelance projects. Tell me what you&apos;re building and I&apos;ll
+          I&apos;m looking for a software engineering internship or alternance (work-study). Tell me what you&apos;re building and I&apos;ll
           reply within a day.
         </Reveal>
 

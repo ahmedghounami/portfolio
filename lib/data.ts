@@ -256,26 +256,26 @@ export const stack = [
 
 export const experience = [
   {
+    hash: "c41d7b9",
+    org: "Sijil Pharma",
+    role: "Freelance Frontend Developer",
+    period: "2026 · 3 months",
+    type: "Freelance",
+    description:
+      "Developed frontend screens and the dashboard of a pharmacy management application with React and Next.js.",
+    skills: ["React", "Next.js"],
+    link: "https://www.sijilpharma.com/",
+  },
+  {
     hash: "a3f9c21",
     org: "TALIO",
     role: "Full-Stack & Automation Engineer Intern",
-    period: "2025 · 4 months",
+    period: "2025 · 6 months",
     type: "Internship",
     description:
-      "Shipped full-stack features with Next.js, Node.js and Supabase, and automated business workflows with n8n integrations, speeding up data pipelines across production modules.",
-    skills: ["Next.js", "Node.js", "Supabase", "n8n"],
+      "Shipped full-stack features with Next.js, Node.js and Supabase, and automated business workflows with n8n integrations. Includes 2 months on an assignment for client a2xcorp, building REST endpoints, database work and client-side state management.",
+    skills: ["React", "Next.js", "Node.js", "Express", "Supabase", "n8n"],
     link: "https://www.taliotalent.com/",
-  },
-  {
-    hash: "7be04d8",
-    org: "a2xcorp",
-    role: "Software Engineering Intern",
-    period: "2025 · 2 months",
-    type: "Internship",
-    description:
-      "Built full-stack web features in an agile team: REST endpoints, database work and client-side state management.",
-    skills: ["React", "Next.js", "Express", "Databases"],
-    link: "https://a2xcorp.com/",
   },
   {
     hash: "42e1337",
